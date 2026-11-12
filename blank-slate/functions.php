@@ -22,13 +22,12 @@ if ( ! function_exists( 'blank_slate_bootstrap' ) ) {
 			esc_html__( 'Blank Slate', 'blank-slate' )
 		);
 
-		// Add our template(s) to the dropdown in the admin (classic themes).
-		add_filter(
-			'theme_page_templates',
-			function ( array $templates ) {
-				return array_merge( $templates, blank_slate_get_templates() );
-			}
-		);
+		// Add our template(s) to the dropdown in the admin (classic themes), for pages and posts.
+		$add_templates = function ( array $templates ) {
+			return array_merge( $templates, blank_slate_get_templates() );
+		};
+		add_filter( 'theme_page_templates', $add_templates );
+		add_filter( 'theme_post_templates', $add_templates );
 
 		// Ensure our template is loaded on the front end.
 		add_filter(
