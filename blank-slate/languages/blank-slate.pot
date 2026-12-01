@@ -2,7 +2,7 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Blank Slate 1.3.1\n"
+"Project-Id-Version: Blank Slate 1.3.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/blank-slate\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -19,11 +19,6 @@ msgstr ""
 #: functions.php:22
 #: functions.php:96
 msgid "Blank Slate"
-msgstr ""
-
-#. Plugin URI of the plugin
-#: blank-slate.php
-msgid "https://wpblankslate.com"
 msgstr ""
 
 #. Description of the plugin

@@ -9,9 +9,8 @@
  *
  * @wordpress-plugin
  * Plugin Name:       Blank Slate
- * Plugin URI:        https://wpblankslate.com
  * Description:       Provides a blank page template for use with WordPress page builders.
- * Version:           1.3.1
+ * Version:           1.3.2
  * Requires PHP:      7.2
  * Requires at least: 5.8
  * Author:            Aaron Reimann & Micah Wood
